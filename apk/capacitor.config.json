@@ -1,0 +1,9 @@
+{
+  "appId": "fr.almeldawy.alminha",
+  "appName": "Quarante hadiths",
+  "webDir": "www",
+  "android": {
+    "adjustMarginsForEdgeToEdge": "force",
+    "backgroundColor": "#f7f3ea"
+  }
+}
